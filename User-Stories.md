@@ -1,15 +1,15 @@
 # Users:
-    * C:
-    * R:
+ - C:
+ - R:
 
 # Posts:
-    * C:
-    * R:
-    * U:
-    * D:
+ - C:
+ - R:
+ - U:
+ - D:
 
 # Communities:
-    * C:
-    * R:
-    * U:
-    * D:
+ - C:
+ - R:
+ - U:
+ - D:
