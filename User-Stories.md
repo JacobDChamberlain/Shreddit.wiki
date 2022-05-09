@@ -1,5 +1,5 @@
 # Users:
-    * C:
+    - C:
     * R:
 
 # Posts:
