@@ -14,7 +14,7 @@
  - registered and logged in users can view all Communities, and create, view, edit, and delete their Communities.
  - unregistered users can view Communities.
 
-Bonus:
+# Bonus:
 
 ## Follows
  - registered and logged in users can join and leave Communities.
