@@ -1,10 +1,12 @@
-# MVP Features (2 full CRUD):
+# MVP Features:
 
 ## Users
  - unregistered users can Sign Up to create an account with us.
  - registered users can Log In to their account to access site functionality.
  - registered and logged in users can Log Out of their account to protect their information.
  - unregistered users can click a 'Demo' button, allowing full app functionality without creating an account.
+
+# 2 Full CRUD:
 
 ## Posts
  - registered and logged in users can view all Posts, and create, view, edit, and delete their Posts.
