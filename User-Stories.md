@@ -20,3 +20,9 @@ As a registered and logged in user, I want to be able to...
  - R: view the Communities I have Followed.
     - view Posts from Communities I Follow in the feed on the Home page `/`
  - U/D: update the list of Communities I Follow by clicking a 'leave' button to remove a Follow.
+
+## Comments:
+ - C: As a registered and logged in user, I want to be able to create Comments on Posts, to express my opinions.
+ - R: As a user, I want to be able to view Comments on Posts, to see where discussions are going.
+ - U: As a registered and logged in user, I want to be able to click an 'Edit Comment' button near Comments I have created to update what I've said or change my thoughts.
+ - D: As a registered an logged in user, I want to be able to click a 'Delete Comment' button near Comments I have created to remove them entirely from the app.
