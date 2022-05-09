@@ -15,6 +15,8 @@
  - D: As a registered and logged in user, I want to be able to click a 'Delete Community' button on the individual page of Communities I have created to remove Communities and their associated Posts in a stress-free, one-click manor.
 
 ## Follows:
- - C: As a registered and logged in user, I want to be able to click a 'join' button, to Follow Communities whose topics and Posts I enjoy.
- - R: As a registered and logged in user, I want to be able to view the Communities I have Followed.
- - U/D: As a registered and logged in user, I want to be able to update the list of Communities I Follow by clicking a 'leave' button to remove a Follow.
+As a registered and logged in user, I want to be able to...
+ - C: click a 'join' button, to Follow Communities whose topics and Posts I enjoy.
+ - R: view the Communities I have Followed.
+    - view Posts from Communities I Follow in the feed on the Home page `/`
+ - U/D: update the list of Communities I Follow by clicking a 'leave' button to remove a Follow.
