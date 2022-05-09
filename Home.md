@@ -1,1 +1,2 @@
-Welcome to Shreddit! Git yer pull
+# Welcome to Shreddit!
+## Git yer pull
