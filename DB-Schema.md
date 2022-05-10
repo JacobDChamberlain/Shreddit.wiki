@@ -1,4 +1,5 @@
 Shreddit Database Schema (MVP)
 
-![shreddit (2)](https://user-images.githubusercontent.com/91109296/167507992-050ae8e4-43ce-4458-b80b-26907721ea5b.png)
+![shreddit_db](https://user-images.githubusercontent.com/91109296/167711088-324bc017-1f5f-4e42-8e6c-4fd8dd395ae5.png)
+
 
